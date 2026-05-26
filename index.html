@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="제주에서 하은의 세상을 펼쳐봅니다.">
+    <title>제주에서 하은의 세상을 펼쳐봅니다</title>
+    <!-- Pretendard Web Font -->
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#jeju" class="logo" id="logo-link">
+                <span class="logo-brand">제주에서</span>
+                <span class="logo-sub">하늘과 바람과 선셋을</span>
+            </a>
+
+            <!-- Mobile Menu Toggle Button (Hamburger) -->
+            <button class="menu-toggle" id="menu-toggle" aria-label="메뉴 열기">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="gnb" id="gnb-nav">
+                <ul class="gnb-list">
+                    <li><a href="#jeju" class="gnb-link" id="gnb-jeju">제주에서</a></li>
+                    <li><a href="#sky" class="gnb-link" id="gnb-sky">하늘</a></li>
+                    <li><a href="#wind" class="gnb-link" id="gnb-wind">바람</a></li>
+                    <li><a href="#cloud" class="gnb-link" id="gnb-cloud">구름</a></li>
+                    <li><a href="#sunset" class="gnb-link" id="gnb-sunset">선셋</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-cta">
+                <a href="#sunset" class="cta-button" id="header-cta-btn">어떻게 이렇게!!!</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section (제주에서) -->
+    <section id="jeju" class="hero-section">
+        <div class="hero-bg-container">
+            <img src="img/main.jpg" alt="Galaxy S25 Ultra Silhouette" class="hero-bg-img" id="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h2 class="hero-subtitle fade-in-up-delay">제주에서 하은의 세상을 펼쳐봅니다</h2>
+            <h1 class="hero-title fade-in-up">World of Haeun.</h1>
+            <p class="hero-description fade-in-up-delay2">청정지역의 아름다움을 담아봅니다.</p>
+            <div class="hero-scroll-indicator fade-in-up-delay3">
+                <span>스크롤하여 발견하기</span>
+                <div class="indicator-arrow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- On-Device AI Section (하늘) -->
+    <section id="sky" class="ai-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag" id="ai-tag">ON-DEVICE AI</span>
+                <h2 class="section-title" id="ai-main-title">하늘을 담는 지능의 진화</h2>
+                <p class="section-subtitle">보세요</p>
+            </div>
+
+            <!-- AI Feature 1: Real-time Translate / "여기는 어디 일까?" -->
+            <div class="ai-feature-row slide-in-left">
+                <div class="feature-text">
+                    <span class="feature-num">01</span>
+                    <h3>여기는 어디 일까?<br><span class="highlight-purple">실시간 온디바이스 탐색</span></h3>
+                    <p>눈앞의 광경이 주는 전율 속에서 속삭이듯 묻습니다. 낯선 제주의 오름에서도, 이국적인 외국 하늘 아래에서도 오직 갤럭시 온디바이스 지능이 실시간으로 장소를 분석하고 직관적인
+                        정보를 전해줍니다.</p>
+                </div>
+                <div class="feature-image-wrapper">
+                    <img src="img/on1.jpg" alt="여기는 어디 일까?" class="feature-img" id="img-on1">
+                </div>
+            </div>
+
+            <!-- AI Feature 2: Circle to Search / "궁금하면 물어 보세요" -->
+            <div class="ai-feature-row row-reverse slide-in-right">
+                <div class="feature-text">
+                    <span class="feature-num">02</span>
+                    <h3>궁금하면 물어 보세요<br><span class="highlight-blue">서클 투 서치 혁신</span></h3>
+                    <p>화면에 간단히 동그라미를 그리는 것만으로 즉시 시작되는 스마트한 여정. 제주 하늘 위로 떠다니는 구름이나 신비로운 식물까지도, 복잡한 검색어를 입력하지 않고 화면 터치 한
+                        번으로 완벽하게 답해줍니다.</p>
+                </div>
+                <div class="feature-image-wrapper">
+                    <img src="img/on2.jpg" alt="궁금하면 물어 보세요" class="feature-img" id="img-on2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Zoom Zone (바람) -->
+    <section id="wind" class="camera-zoom-section">
+        <div class="parallax-wrapper">
+            <img src="img/on3.jpg" alt="Parallax Zoom Image" class="zoom-parallax-img" id="zoom-img">
+            <div class="parallax-overlay"></div>
+        </div>
+        <div class="camera-zoom-content">
+            <span class="section-tag" id="camera-tag">ULTIMATE PARALLAX ZOOM</span>
+            <h2 class="zoom-title">바람은 어떻게?</h2>
+            <p class="zoom-subtitle-desc">바람의 거친 숨결을 담아내는 혁신적인 기술력</p>
+            <div class="zoom-specs">
+                <div class="spec-card">
+                    <h4>바람은 어떻게?</h4>
+                    <p>빛을 모으고 바람을 타는 미세한 디테일까지, 흔들림 없이 정밀하게 보정하는 초광각 프로 그레이드 카메라 센서.</p>
+                </div>
+                <div class="spec-card">
+                    <h4>구름은 또 어떻게?</h4>
+                    <p>스스로 최적의 노출을 맞추는 초고화질 프로세서가 노을빛 구름의 가장자리 결 하나까지 숨죽이듯 선명하게 묘사합니다.</p>
+                </div>
+                <div class="spec-card">
+                    <h4>줌 해 볼까요?.</h4>
+                    <p>100배 스페이스 줌과 나이토그래피가 결합되어, 눈에 보이지 않던 먼 지평선 너머의 진실까지 왜곡 없이 당신 눈앞으로 끌어당깁니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cloud / Sunset Scenery Zone (구름) -->
+    <section id="cloud" class="cloud-section">
+        <div class="cloud-bg-container">
+            <img src="img/on4.jpg" alt="구름과 선셋 광경" class="cloud-bg-img" id="cloud-img">
+            <div class="cloud-overlay"></div>
+        </div>
+        <div class="cloud-content">
+            <span class="section-tag" id="cloud-tag">SUNSET MASTERPIECE</span>
+            <h2 class="cloud-title">구름 사이로 스며드는<br><span class="gradient-text">황홀한 선셋의 광경</span></h2>
+            <p class="cloud-desc">제주의 붉어지는 구름과 노을을 완벽한 예술적 명작으로 재탄생시킵니다. 어떤 각도와 어떤 찰나에서도,
+                선셋의 장엄함을 있는 그대로 재현해냅니다.</p>
+        </div>
+    </section>
+
+    <!-- CTA & Footer Section (선셋 / buy) -->
+    <footer id="sunset" class="footer-cta-section">
+        <div class="footer-container">
+            <div class="footer-cta-content">
+                <h2 class="footer-title" id="buy">어떻게 이렇게!!!</h2>
+                <p class="footer-subtitle">아름다운 제주에서, 당신을 위해 펼쳐지는 새로운 세상에 만나보세요.</p>
+
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <span class="benefit-icon">🎁</span>
+                        <h5>알고 싶어요?</h5>
+                        <p>궁금하세요?</p>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">💳</span>
+                        <h5>함께</h5>
+                        <p>그려봐요</p>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">✨</span>
+                        <h5>Haeun Limited Edition</h5>
+                        <p>제주의 하늘빛과 선셋 오렌지를 그라데이션으로 형상화한 하은 시그니처 각인 에디션</p>
+                    </div>
+                </div>
+
+                <div class="footer-cta-action">
+                    <a href="#" class="primary-btn" id="buy-now-btn">제주에서 하은의 세상 예약하기</a>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 World of Haeun & Samsung Galaxy. All rights reserved. 본 페이지는 포트폴리오 목적으로
+                    제작된 시뮬레이션 랜딩 페이지입니다.</p>
+                <div class="footer-links">
+                    <a href="#">개인정보 처리방침</a>
+                    <a href="#">이용약관</a>
+                    <a href="#">고객센터</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
